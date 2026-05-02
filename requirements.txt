@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+torch>=2.0
+transformers>=4.40
+openai>=1.0
+requests
+rouge-score
+tqdm
